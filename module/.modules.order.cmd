@@ -1,0 +1,1 @@
+savedcmd_/home/doga/Masaüstü/comp-304-project-1-fall-2024-coderduo/module/modules.order := {   echo /home/doga/Masaüstü/comp-304-project-1-fall-2024-coderduo/module/psvis.o; :; } > /home/doga/Masaüstü/comp-304-project-1-fall-2024-coderduo/module/modules.order

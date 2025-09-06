@@ -1,0 +1,1 @@
+savedcmd_/home/doga/Masaüstü/comp-304-project-1-fall-2024-coderduo/module/Module.symvers :=  scripts/mod/modpost -M -m -a      -o /home/doga/Masaüstü/comp-304-project-1-fall-2024-coderduo/module/Module.symvers -T /home/doga/Masaüstü/comp-304-project-1-fall-2024-coderduo/module/modules.order -i Module.symvers -e 
